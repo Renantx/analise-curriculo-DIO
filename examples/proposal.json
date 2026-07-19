@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0",
+  "document_type": "proposal",
+  "locale": "pt_BR",
+  "data": {
+    "meta": {
+      "author": "Consultoria Exemplo Ltda.",
+      "client": "Cliente Exemplo S.A.",
+      "institution": "Instituição Exemplo",
+      "title": "Proposta de Modernização de Relatórios",
+      "subtitle": "MVP de automação documental",
+      "city": "São Paulo",
+      "year": "2026",
+      "version": "1.0",
+      "responsible": "Marina Exemplo",
+      "contact": "contato@exemplo.example.com"
+    },
+    "presentation": "Esta proposta descreve o escopo de um MVP de geração documental.",
+    "context": "O cliente possui processos manuais de elaboração de relatórios.",
+    "problem": "Retrabalho e inconsistência entre versões de documentos.",
+    "objectives": "Automatizar a geração de PDF/DOCX com dados estruturados.",
+    "scope": "Currículos, propostas e relatórios técnicos no MVP.",
+    "out_of_scope": "OCR, autenticação e integração com ATS comerciais.",
+    "deliverables": "Aplicação Streamlit, documentação e exemplos.",
+    "approach": "Entrega incremental com validação contínua.",
+    "methodology": "Boas práticas inspiradas em PMI para escopo, riscos e aceite.",
+    "assumptions": "Disponibilidade de stakeholders para validação semanal.",
+    "constraints": "Prazo de 6 semanas e processamento local sem APIs externas.",
+    "responsibilities": "Cliente valida conteúdo; fornecedor implementa a ferramenta.",
+    "schedule": [
+      {
+        "name": "Descoberta",
+        "description": "Levantamento de requisitos",
+        "responsible": "Marina Exemplo",
+        "start_date": "2026-08-01",
+        "end_date": "2026-08-07",
+        "duration": "1 semana",
+        "dependencies": "",
+        "status": "planned"
+      },
+      {
+        "name": "Implementação",
+        "description": "Desenvolvimento do MVP",
+        "responsible": "Time Exemplo",
+        "start_date": "2026-08-08",
+        "end_date": "2026-09-05",
+        "duration": "4 semanas",
+        "dependencies": "Descoberta",
+        "status": "planned"
+      }
+    ],
+    "budget_lines": [
+      {
+        "item": "Análise",
+        "description": "Levantamento",
+        "quantity": "1",
+        "unit_price": "2500.00"
+      },
+      {
+        "item": "Desenvolvimento",
+        "description": "MVP Streamlit",
+        "quantity": "1",
+        "unit_price": "12000.00"
+      }
+    ],
+    "currency": "BRL",
+    "tax_percent": "0",
+    "discount": "0",
+    "payment_terms": "50% no início e 50% na entrega.",
+    "risks": "Mudança de escopo sem replanejamento.",
+    "acceptance_criteria": "Documentos exportáveis e testes automatizados passando.",
+    "validity": "30 dias",
+    "terms": "Valores em BRL. Propriedade intelectual conforme contrato.",
+    "signatures": "______________________\nMarina Exemplo",
+    "locale": "pt_BR"
+  }
+}

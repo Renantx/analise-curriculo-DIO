@@ -1,0 +1,49 @@
+[project]
+name = "gerador-documentos-ats"
+version = "1.0.0"
+description = "Gerador de Currículos e Documentos Técnicos ATS-Friendly"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Projeto Educacional DIO" }]
+
+dependencies = [
+  "streamlit>=1.32,<2",
+  "reportlab>=4.0,<5",
+  "python-docx>=1.1,<2",
+  "pypdf>=4.0,<7",
+  "Pillow>=10.0,<13",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+  "pytest-cov>=5.0",
+  "ruff>=0.6",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+src = ["src", "app.py", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "N"]
+ignore = ["E501"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["N802", "N803"]
+# Nomes de locale exigidos pelo produto (pt_BR / en_US).
+"src/i18n/pt_BR.py" = ["N999"]
+"src/i18n/en_US.py" = ["N999"]
+# sys.path precisa ser ajustado antes dos imports do pacote src.
+"app.py" = ["E402"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"

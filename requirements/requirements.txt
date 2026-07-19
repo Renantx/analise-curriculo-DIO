@@ -1,0 +1,5 @@
+streamlit>=1.32,<2
+reportlab>=4.0,<5
+python-docx>=1.1,<2
+pypdf>=4.0,<7
+Pillow>=10.0,<13

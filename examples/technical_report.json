@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "document_type": "technical_report",
+  "locale": "pt_BR",
+  "data": {
+    "author": "Marina Exemplo",
+    "institution": "Universidade Exemplo",
+    "title": "Relatório Técnico de Automação Documental",
+    "subtitle": "Estudo de caso fictício",
+    "city": "São Paulo",
+    "year": "2026",
+    "advisor": "Prof. Exemplo",
+    "abstract_pt": "Este relatório descreve um protótipo local para geração de documentos com foco em legibilidade para sistemas ATS.",
+    "keywords_pt": [
+      "currículo",
+      "ATS",
+      "Streamlit",
+      "documentos"
+    ],
+    "abstract_en": "This report describes a local prototype for ATS-friendly document generation.",
+    "keywords_en": [
+      "resume",
+      "ATS",
+      "Streamlit",
+      "documents"
+    ],
+    "introduction": "O problema abordado é a baixa legibilidade de currículos com layouts complexos.",
+    "objectives": "Implementar um gerador local com exportação PDF/DOCX e análise heurística.",
+    "methodology": "Desenvolvimento iterativo com testes automatizados e documentação como fonte da verdade.",
+    "development": "A solução organiza domínio, geradores, analisadores e interface Streamlit.",
+    "results": "O MVP gera documentos reabríveis e calcula pontuação ATS explicável.",
+    "discussion": "A aproximação ABNT/PMI é estrutural e não substitui revisão institucional.",
+    "conclusion": "O protótipo atende ao escopo local sem APIs externas.",
+    "recommendations": "Evoluir OCR e templates avançados em versões futuras.",
+    "references": [
+      "ASSOCIAÇÃO EXEMPLO. Guia fictício de documentação, 2025."
+    ],
+    "glossary": [
+      "ATS: Applicant Tracking System"
+    ],
+    "appendices": [
+      "Apêndice A — Exemplos fictícios de campos."
+    ],
+    "annexes": [],
+    "settings": {
+      "paper": "A4",
+      "margin_cm": 3.0,
+      "line_spacing": 1.5,
+      "numbered_headings": true
+    },
+    "locale": "pt_BR"
+  }
+}

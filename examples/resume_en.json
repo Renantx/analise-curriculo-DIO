@@ -1,0 +1,121 @@
+{
+  "schema_version": "1.0",
+  "document_type": "resume",
+  "locale": "en_US",
+  "data": {
+    "contact": {
+      "full_name": "Marina Example",
+      "professional_title": "Software Engineer",
+      "email": "marina.exemplo@example.com",
+      "phone": "+55 11 90000-0000",
+      "city": "São Paulo",
+      "state": "SP",
+      "country": "Brazil",
+      "linkedin": "https://linkedin.com/in/marina-exemplo",
+      "github": "https://github.com/marina-exemplo",
+      "portfolio": "https://example.com/marina",
+      "website": ""
+    },
+    "summary": "Software engineer with experience delivering web applications, automated tests and clear technical documentation.",
+    "skills": [
+      {
+        "name": "Python",
+        "category": "technical",
+        "keywords": []
+      },
+      {
+        "name": "SQL",
+        "category": "technical",
+        "keywords": []
+      },
+      {
+        "name": "Communication",
+        "category": "behavioral",
+        "keywords": []
+      }
+    ],
+    "experiences": [
+      {
+        "company": "Example Tech Company",
+        "role": "Software Engineer",
+        "location": "São Paulo, Brazil",
+        "start_date": "2021-03-01",
+        "end_date": null,
+        "is_current": true,
+        "summary": "Built internal tools and APIs for reporting workflows.",
+        "achievements": [
+          "Reduced report generation time with batch processing",
+          "Improved test coverage on critical modules"
+        ]
+      }
+    ],
+    "education": [
+      {
+        "institution": "Example University",
+        "course": "Computer Science",
+        "degree": "BSc",
+        "start_date": "2016-02-01",
+        "end_date": "2020-12-01",
+        "status": "completed",
+        "description": ""
+      }
+    ],
+    "projects": [
+      {
+        "name": "Document Toolkit",
+        "description": "Local toolkit to generate ATS-friendly resumes.",
+        "technologies": [
+          "Python",
+          "Streamlit"
+        ],
+        "url": ""
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Example Cloud Associate",
+        "issuer": "Example Cloud",
+        "date": "2023-05-01",
+        "url": ""
+      }
+    ],
+    "courses": [],
+    "languages": [
+      {
+        "name": "Portuguese",
+        "level": "Native"
+      },
+      {
+        "name": "English",
+        "level": "B2"
+      }
+    ],
+    "publications": [],
+    "volunteer": [],
+    "awards": [],
+    "additional_info": "",
+    "settings": {
+      "locale": "en_US",
+      "density": "normal",
+      "font_size": 11,
+      "paper": "A4",
+      "margin_cm": 1.5,
+      "show_section_titles": true,
+      "section_order": [
+        "summary",
+        "skills",
+        "experience",
+        "education",
+        "projects",
+        "certifications",
+        "courses",
+        "languages",
+        "publications",
+        "volunteer",
+        "awards",
+        "additional"
+      ],
+      "hidden_sections": []
+    }
+  }
+}

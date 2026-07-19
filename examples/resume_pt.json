@@ -1,0 +1,121 @@
+{
+  "schema_version": "1.0",
+  "document_type": "resume",
+  "locale": "pt_BR",
+  "data": {
+    "contact": {
+      "full_name": "Marina Exemplo",
+      "professional_title": "Engenheira de Software",
+      "email": "marina.exemplo@example.com",
+      "phone": "+55 11 90000-0000",
+      "city": "São Paulo",
+      "state": "SP",
+      "country": "Brasil",
+      "linkedin": "https://linkedin.com/in/marina-exemplo",
+      "github": "https://github.com/marina-exemplo",
+      "portfolio": "https://example.com/marina",
+      "website": ""
+    },
+    "summary": "Profissional de software com experiência em aplicações web, automação de testes e documentação técnica clara.",
+    "skills": [
+      {
+        "name": "Python",
+        "category": "technical",
+        "keywords": []
+      },
+      {
+        "name": "SQL",
+        "category": "technical",
+        "keywords": []
+      },
+      {
+        "name": "Comunicação",
+        "category": "behavioral",
+        "keywords": []
+      }
+    ],
+    "experiences": [
+      {
+        "company": "Empresa Exemplo Tecnologia",
+        "role": "Engenheira de Software",
+        "location": "São Paulo, Brasil",
+        "start_date": "2021-03-01",
+        "end_date": null,
+        "is_current": true,
+        "summary": "Desenvolvimento de APIs e ferramentas internas de relatórios.",
+        "achievements": [
+          "Reduziu o tempo de geração de relatórios com processamento em lote",
+          "Ampliou a cobertura de testes em módulos críticos"
+        ]
+      }
+    ],
+    "education": [
+      {
+        "institution": "Universidade Exemplo",
+        "course": "Ciência da Computação",
+        "degree": "Bacharelado",
+        "start_date": "2016-02-01",
+        "end_date": "2020-12-01",
+        "status": "completed",
+        "description": ""
+      }
+    ],
+    "projects": [
+      {
+        "name": "Kit de Documentos",
+        "description": "Ferramenta local para gerar currículos ATS-friendly.",
+        "technologies": [
+          "Python",
+          "Streamlit"
+        ],
+        "url": ""
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Certificação Cloud Exemplo",
+        "issuer": "Nuvem Exemplo",
+        "date": "2023-05-01",
+        "url": ""
+      }
+    ],
+    "courses": [],
+    "languages": [
+      {
+        "name": "Português",
+        "level": "Nativo"
+      },
+      {
+        "name": "Inglês",
+        "level": "B2"
+      }
+    ],
+    "publications": [],
+    "volunteer": [],
+    "awards": [],
+    "additional_info": "",
+    "settings": {
+      "locale": "pt_BR",
+      "density": "normal",
+      "font_size": 11,
+      "paper": "A4",
+      "margin_cm": 1.5,
+      "show_section_titles": true,
+      "section_order": [
+        "summary",
+        "skills",
+        "experience",
+        "education",
+        "projects",
+        "certifications",
+        "courses",
+        "languages",
+        "publications",
+        "volunteer",
+        "awards",
+        "additional"
+      ],
+      "hidden_sections": []
+    }
+  }
+}
